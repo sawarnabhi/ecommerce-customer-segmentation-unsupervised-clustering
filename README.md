@@ -60,8 +60,7 @@ Make sure you have Python 3.8+ installed on your system.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/E-Commerce-Customer-Segmentation-System.git
-   cd E-Commerce-Customer-Segmentation-System
+   git clone https://github.com/sawarnabhi/ecommerce-customer-segmentation-unsupervised-clustering.git
    ```
 
 2. **Install dependencies**
